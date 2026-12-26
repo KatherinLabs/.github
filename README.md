@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner-github.png" alt="KatherinLabs — Demystifying data storage" width="100%" />
+  <img src="banner-github.png" alt="KatherinLabs — Demystifying data storage" width="100%" />
 </div>
 
 <br />
